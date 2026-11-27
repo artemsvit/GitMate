@@ -37,7 +37,7 @@ Git Mate (formerly Gitler; the folder keeps the old name) is a local Git client 
 
 ## Git and release
 
-- Branch `master`. `origin` fetches from GitHub and pushes to both GitHub (`artemsvit/GitMate`) and the Gitea on the NAS (`artsvit/GitMate`, remote `gitea`). Push tags with `git push origin --tags`. Commit or push only when asked; after a push, check both with `git ls-remote github`-style checks on `origin` and `gitea`.
+- Branch `master`. `origin` fetches from GitHub and pushes to both GitHub (`artemsvit/GitMate`) and the Gitea on the NAS (`artsvit/GitMate`, remote `gitea`). Push tags with `git push origin --tags`. Commit or push only when asked; after a push, check both with `git ls-remote origin` and `git ls-remote gitea`.
 - Release with the `release` skill.
 
 ## Skills
